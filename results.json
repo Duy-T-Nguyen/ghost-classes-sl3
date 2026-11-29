@@ -1,0 +1,1562 @@
+[
+  {
+    "m": 0,
+    "dim_N_m": 1,
+    "dims_C_q": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "dims_H_q": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "euler_char_C": 1,
+    "euler_char_H": 1,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": null,
+    "neg_test_e2m_minus_1_e3_not_cycle": null,
+    "wall_time_s": 0.001864,
+    "peak_memory_kb": 30084
+  },
+  {
+    "m": 1,
+    "dim_N_m": 3,
+    "dims_C_q": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "euler_char_C": 1,
+    "euler_char_H": 1,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": false,
+    "wall_time_s": 0.00332,
+    "peak_memory_kb": 30652
+  },
+  {
+    "m": 2,
+    "dim_N_m": 6,
+    "dims_C_q": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "euler_char_C": 0,
+    "euler_char_H": 0,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": false,
+    "wall_time_s": 0.004098,
+    "peak_memory_kb": 30612
+  },
+  {
+    "m": 3,
+    "dim_N_m": 10,
+    "dims_C_q": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "euler_char_C": 1,
+    "euler_char_H": 1,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.007573,
+    "peak_memory_kb": 31576
+  },
+  {
+    "m": 4,
+    "dim_N_m": 15,
+    "dims_C_q": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "euler_char_C": 0,
+    "euler_char_H": 0,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": false,
+    "wall_time_s": 0.019886,
+    "peak_memory_kb": 30752
+  },
+  {
+    "m": 5,
+    "dim_N_m": 21,
+    "dims_C_q": [
+      0,
+      2,
+      4,
+      1
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "euler_char_C": 1,
+    "euler_char_H": 1,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.029255,
+    "peak_memory_kb": 31892
+  },
+  {
+    "m": 6,
+    "dim_N_m": 28,
+    "dims_C_q": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "euler_char_C": 0,
+    "euler_char_H": 0,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.061723,
+    "peak_memory_kb": 32032
+  },
+  {
+    "m": 7,
+    "dim_N_m": 36,
+    "dims_C_q": [
+      0,
+      4,
+      7,
+      2
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "euler_char_C": 1,
+    "euler_char_H": 1,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.057494,
+    "peak_memory_kb": 32364
+  },
+  {
+    "m": 8,
+    "dim_N_m": 45,
+    "dims_C_q": [
+      4,
+      6,
+      3,
+      1
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "euler_char_C": 0,
+    "euler_char_H": 0,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.100858,
+    "peak_memory_kb": 32476
+  },
+  {
+    "m": 9,
+    "dim_N_m": 55,
+    "dims_C_q": [
+      1,
+      6,
+      10,
+      3
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "euler_char_C": 2,
+    "euler_char_H": 2,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.247626,
+    "peak_memory_kb": 32556
+  },
+  {
+    "m": 10,
+    "dim_N_m": 66,
+    "dims_C_q": [
+      5,
+      9,
+      5,
+      2
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "euler_char_C": -1,
+    "euler_char_H": -1,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.228738,
+    "peak_memory_kb": 33900
+  },
+  {
+    "m": 11,
+    "dim_N_m": 78,
+    "dims_C_q": [
+      1,
+      9,
+      13,
+      4
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "euler_char_C": 1,
+    "euler_char_H": 1,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.443221,
+    "peak_memory_kb": 36148
+  },
+  {
+    "m": 12,
+    "dim_N_m": 91,
+    "dims_C_q": [
+      7,
+      12,
+      8,
+      3
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "euler_char_C": 0,
+    "euler_char_H": 0,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.45539,
+    "peak_memory_kb": 39260
+  },
+  {
+    "m": 13,
+    "dim_N_m": 105,
+    "dims_C_q": [
+      2,
+      12,
+      17,
+      5
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "euler_char_C": 2,
+    "euler_char_H": 2,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.629881,
+    "peak_memory_kb": 43180
+  },
+  {
+    "m": 14,
+    "dim_N_m": 120,
+    "dims_C_q": [
+      8,
+      16,
+      11,
+      4
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "euler_char_C": -1,
+    "euler_char_H": -1,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 0.818858,
+    "peak_memory_kb": 49020
+  },
+  {
+    "m": 15,
+    "dim_N_m": 136,
+    "dims_C_q": [
+      3,
+      16,
+      22,
+      7
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "euler_char_C": 2,
+    "euler_char_H": 2,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 1.315254,
+    "peak_memory_kb": 55616
+  },
+  {
+    "m": 16,
+    "dim_N_m": 153,
+    "dims_C_q": [
+      10,
+      20,
+      14,
+      5
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "euler_char_C": -1,
+    "euler_char_H": -1,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 1.456752,
+    "peak_memory_kb": 60864
+  },
+  {
+    "m": 17,
+    "dim_N_m": 171,
+    "dims_C_q": [
+      4,
+      20,
+      26,
+      8
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "euler_char_C": 2,
+    "euler_char_H": 2,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 1.937056,
+    "peak_memory_kb": 70200
+  },
+  {
+    "m": 18,
+    "dim_N_m": 190,
+    "dims_C_q": [
+      12,
+      25,
+      19,
+      7
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "euler_char_C": -1,
+    "euler_char_H": -1,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 2.423835,
+    "peak_memory_kb": 82672
+  },
+  {
+    "m": 19,
+    "dim_N_m": 210,
+    "dims_C_q": [
+      5,
+      25,
+      32,
+      10
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "euler_char_C": 2,
+    "euler_char_H": 2,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 3.559053,
+    "peak_memory_kb": 92260
+  },
+  {
+    "m": 20,
+    "dim_N_m": 231,
+    "dims_C_q": [
+      14,
+      30,
+      23,
+      8
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "euler_char_C": -1,
+    "euler_char_H": -1,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 3.88223,
+    "peak_memory_kb": 103524
+  },
+  {
+    "m": 21,
+    "dim_N_m": 253,
+    "dims_C_q": [
+      7,
+      30,
+      38,
+      12
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "euler_char_C": 3,
+    "euler_char_H": 3,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 4.879924,
+    "peak_memory_kb": 119296
+  },
+  {
+    "m": 22,
+    "dim_N_m": 276,
+    "dims_C_q": [
+      16,
+      36,
+      28,
+      10
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "euler_char_C": -2,
+    "euler_char_H": -2,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 5.509581,
+    "peak_memory_kb": 138644
+  },
+  {
+    "m": 23,
+    "dim_N_m": 300,
+    "dims_C_q": [
+      8,
+      36,
+      44,
+      14
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "euler_char_C": 2,
+    "euler_char_H": 2,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 7.785998,
+    "peak_memory_kb": 157392
+  },
+  {
+    "m": 24,
+    "dim_N_m": 325,
+    "dims_C_q": [
+      19,
+      42,
+      34,
+      12
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "euler_char_C": -1,
+    "euler_char_H": -1,
+    "T_U": false,
+    "r_U_prime": 0,
+    "r_both": 0,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": false,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 8.531519,
+    "peak_memory_kb": 178740
+  },
+  {
+    "m": 25,
+    "dim_N_m": 351,
+    "dims_C_q": [
+      10,
+      42,
+      51,
+      16
+    ],
+    "dims_H_q": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "euler_char_C": 3,
+    "euler_char_H": 3,
+    "T_U": true,
+    "r_U_prime": 0,
+    "r_both": 1,
+    "patch_sizes": {
+      "U": {
+        "depth": 4,
+        "W0": 367,
+        "W1": 681,
+        "W2": 331
+      },
+      "U_prime": {
+        "depth": 3,
+        "W0": 115,
+        "W1": 201,
+        "W2": 87
+      }
+    },
+    "orbit_counts_per_size": {
+      "6": 1,
+      "5": 1,
+      "4": 2,
+      "3": 1
+    },
+    "stabiliser_orders_per_size": {
+      "6": [
+        24
+      ],
+      "5": [
+        8
+      ],
+      "4": [
+        12,
+        24
+      ],
+      "3": [
+        24
+      ]
+    },
+    "neg_test_e2m_not_cycle": true,
+    "neg_test_e2m_minus_1_e3_not_cycle": true,
+    "wall_time_s": 10.403286,
+    "peak_memory_kb": 203652
+  }
+]
