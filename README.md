@@ -14,7 +14,7 @@ The dimensions agree with Theorem 16 and Remark 19 of Bajpai, Harder, Horozov an
 
 ## Reproduce
 
-Run from inside `public/`:
+Run from the root of this repository:
 
 ```bash
 python ghost_sl3.py --mmax 25 --workers 4 --out results.json
@@ -24,7 +24,7 @@ Measured runtime and memory (`m = 0..25`, 4 workers): `17.29s` wall time, `203,2
 
 ## Tests
 
-Run from the parent directory or inside `public/`:
+Run from the root of this repository:
 
 ```bash
 python -m pytest -q test_ghost_sl3.py
@@ -54,4 +54,4 @@ Each record in the JSON array corresponds to one degree `m`:
 
 ## extras/
 
-A small puzzle (). It is not needed to reproduce anything, and nothing in the note depends on it.
+A small puzzle (`lr-puzzle.json` and `note.enc`; see `extras/README.md`). It is not needed to reproduce anything, and nothing in the note depends on it.
