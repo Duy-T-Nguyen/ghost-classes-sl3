@@ -7,6 +7,12 @@ Computes exact rational homology `H_q(SL_3(Z); Sym^m(Q^3))` (`q = 0..3`, `m = 0.
 
 The dimensions agree with Theorem 16 and Remark 19 of Bajpai, Harder, Horozov and Moya Giusti, and `T_U` is `True` for every odd `m`, as Theorem 1.1 of the note predicts for `k = 3`. No proof in the note depends on it.
 
+## Found an error?
+
+If you find a genuine error in the note or in this code, please open an issue here or write to
+tdnguyen.research@gmail.com. Once the error is confirmed, you will be thanked by name in the
+Acknowledgments of the corrected version of the note and in this README, if you agree to be named.
+
 ## Requirements
 
 - Python 3 (tested with 3.13)
